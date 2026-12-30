@@ -1,0 +1,115 @@
+/* Semantic colors shared by every surface, status and chart. */
+:root {
+  color-scheme:light;
+  --sans:"Segoe UI",Arial,sans-serif;
+  --mono:"Cascadia Code",Consolas,monospace;
+  --serif:"Segoe UI",Arial,sans-serif;
+  --bg:#f3f6fb; --paper:#fff; --ink:#162944; --muted:#586b85;
+  --line:#dce4ef; --border-hover:#acbdd6; --surface-raised:#f8fafd; --soft:#edf2f9;
+  --accent:#235cc9; --accent-hover:#1a4fae; --accent-contrast:#fff; --accent-soft:#eaf1ff; --accent-line:#c1d3f5;
+  --green:#235cc9; --lime:#c1d3f5; --focus:#3373e9;
+  --positive:#147453; --positive-soft:#e6f5ef; --positive-line:#b5decf;
+  --amber:#8b5815; --amber-bg:#fff5e5; --amber-line:#edd7b1; --notice-ink:#72542e;
+  --red:#b73946; --red-soft:#fff0f1; --red-line:#ecc8cc;
+  --nav-bg:#11213a; --nav-ink:#edf3fe; --nav-muted:#a9bbd6; --nav-line:#30435f; --nav-hover:#1b2f4d;
+  --shadow-sm:0 2px 3px #19335506,0 10px 24px -16px #19335540;
+  --surface-glint:#ffffffd9; --depth-edge:#cbd7e8;
+  /* Decorative objects reuse the established blue palette. */
+  --teal:var(--accent); --teal-soft:var(--accent-soft); --teal-line:var(--accent-line);
+  --shadow-inset:inset 0 2px 5px #1933550b;
+  --shadow-panel:inset 0 1px 0 var(--surface-glint),0 3px 0 -1px var(--depth-edge),0 16px 32px -24px #19335566;
+  --shadow-float:inset 0 1px 0 var(--surface-glint),0 5px 0 -2px var(--depth-edge),0 24px 42px -24px #19335566;
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --bg:#0d1727; --paper:#142238; --ink:#e7eefb; --muted:#a7b9d2;
+  --line:#2d405d; --border-hover:#60789b; --surface-raised:#182941; --soft:#21334f;
+  --accent:#8db4ff; --accent-hover:#a8c5ff; --accent-contrast:#112344; --accent-soft:#20395f; --accent-line:#385984;
+  --green:#8db4ff; --lime:#385984; --focus:#a8c5ff;
+  --positive:#79d6b5; --positive-soft:#183b38; --positive-line:#2d6258;
+  --amber:#f3ca8b; --amber-bg:#3a3024; --amber-line:#665438; --notice-ink:#e5caa3;
+  --red:#ffacb5; --red-soft:#432939; --red-line:#734152;
+  --nav-bg:#0c1729; --nav-ink:#edf3fe; --nav-muted:#a7bad6; --nav-line:#293d5a; --nav-hover:#162940;
+  --shadow-sm:0 2px 3px #0000001a,0 10px 24px -16px #00000080;
+  --surface-glint:#ffffff0c; --depth-edge:#233754;
+  --teal:var(--accent); --teal-soft:var(--accent-soft); --teal-line:var(--accent-line);
+  --shadow-inset:inset 0 2px 5px #00000030;
+  --shadow-panel:inset 0 1px 0 var(--surface-glint),0 3px 0 -1px var(--depth-edge),0 16px 32px -24px #000000b3;
+  --shadow-float:inset 0 1px 0 var(--surface-glint),0 5px 0 -2px var(--depth-edge),0 24px 42px -24px #000000b3;
+}
+
+/* The signed-in research desk and its entrance share one private palette. */
+:root.workspace-page {
+  --bg: #f6f6f0;
+  --paper: #fffffb;
+  --ink: #182d26;
+  --muted: #56675e;
+  --line: #d9dfd3;
+  --border-hover: #9cad9d;
+  --surface-raised: #f7f8f2;
+  --soft: #eef1e8;
+  --accent: #235c43;
+  --accent-hover: #194a35;
+  --accent-contrast: #fff;
+  --accent-soft: #e9f1df;
+  --accent-line: #c4d6bb;
+  --green: var(--accent);
+  --lime: var(--accent-line);
+  --focus: #376943;
+  --positive: #24633f;
+  --positive-soft: #e6f2e3;
+  --positive-line: #bcd4bb;
+  --amber: #87541b;
+  --amber-bg: #faf2df;
+  --amber-line: #e6d4ab;
+  --notice-ink: #6d501f;
+  --red: #a23e38;
+  --red-soft: #f9eeea;
+  --red-line: #e8c8c1;
+  --nav-bg: #102e25;
+  --nav-ink: #f2f6e9;
+  --nav-muted: #bfcec1;
+  --nav-line: #345246;
+  --nav-hover: #214437;
+  --nav-selected: #deebbf;
+  --nav-selected-ink: #183828;
+  --depth-edge: var(--line);
+  --shadow-sm: 0 2px 8px #213d2810;
+  --shadow-panel: 0 1px 2px #213d280a;
+  --shadow-float: 0 8px 24px #213d2817;
+  --desk-display: Georgia, "Times New Roman", serif;
+}
+:root.workspace-page[data-theme="dark"] {
+  --bg: #111c18;
+  --paper: #192820;
+  --ink: #eef3e7;
+  --muted: #b4c3b6;
+  --line: #35483c;
+  --border-hover: #708b74;
+  --surface-raised: #1e3026;
+  --soft: #24372c;
+  --accent: #b4d9a8;
+  --accent-hover: #cde9bd;
+  --accent-contrast: #173123;
+  --accent-soft: #283e2c;
+  --accent-line: #486149;
+  --focus: #cde6a8;
+  --positive: #a3d7aa;
+  --positive-soft: #223d2b;
+  --positive-line: #45684c;
+  --amber: #efd19a;
+  --amber-bg: #382f20;
+  --amber-line: #635236;
+  --notice-ink: #ebd6af;
+  --red: #f0aaa0;
+  --red-soft: #412c2b;
+  --red-line: #724a44;
+  --nav-bg: #0c231b;
+  --nav-ink: #f1f6eb;
+  --nav-muted: #bacabf;
+  --nav-line: #334c3c;
+  --nav-hover: #233d2d;
+  --shadow-sm: 0 2px 8px #00000018;
+  --shadow-panel: 0 1px 2px #00000024;
+  --shadow-float: 0 8px 24px #00000045;
+}
